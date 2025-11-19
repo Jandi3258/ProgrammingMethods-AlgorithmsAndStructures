@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ce30885d-edfd-44b2-9002-96f8c0442bdf" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Efektywny_Quick_Sort.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Source.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2gBOoaicJeAer50FoRd45gXnFVt" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Source.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Dell/OneDrive/Pulpit/Metody Programowania/BaCa MP/BaCa7/Efektywny_Quick_Sort/src/Main.java&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ce30885d-edfd-44b2-9002-96f8c0442bdf" name="Changes" comment="" />
+      <created>1715167682091</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1715167682091</updated>
+      <workItem from="1715167683200" duration="175000" />
+      <workItem from="1715616109162" duration="1868000" />
+      <workItem from="1715634707688" duration="1729000" />
+      <workItem from="1715773561017" duration="13256000" />
+      <workItem from="1715857553525" duration="854000" />
+      <workItem from="1715859289375" duration="49000" />
+      <workItem from="1715859564140" duration="5618000" />
+      <workItem from="1715868926119" duration="83000" />
+      <workItem from="1715870360553" duration="2733000" />
+      <workItem from="1715874361691" duration="6578000" />
+      <workItem from="1715889146790" duration="3992000" />
+      <workItem from="1715893589275" duration="2682000" />
+      <workItem from="1715896834998" duration="119000" />
+      <workItem from="1715972929854" duration="247000" />
+      <workItem from="1715973212000" duration="3628000" />
+      <workItem from="1716036960401" duration="4915000" />
+      <workItem from="1716043743656" duration="5087000" />
+      <workItem from="1716065148456" duration="13042000" />
+      <workItem from="1716225343979" duration="21561000" />
+      <workItem from="1716300767224" duration="547000" />
+      <workItem from="1716302681418" duration="688000" />
+      <workItem from="1716303380548" duration="3995000" />
+      <workItem from="1716307788126" duration="5463000" />
+      <workItem from="1716326334944" duration="4288000" />
+      <workItem from="1716330662097" duration="4789000" />
+      <workItem from="1716369022729" duration="3797000" />
+      <workItem from="1716380168153" duration="3323000" />
+      <workItem from="1716384137411" duration="2965000" />
+      <workItem from="1716387901872" duration="497000" />
+      <workItem from="1716390155399" duration="51000" />
+      <workItem from="1716412195700" duration="221000" />
+      <workItem from="1716495590940" duration="135000" />
+      <workItem from="1716546366364" duration="542000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.ArrayIndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

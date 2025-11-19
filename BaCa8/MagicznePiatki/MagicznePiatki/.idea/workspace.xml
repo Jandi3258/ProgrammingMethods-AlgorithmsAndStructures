@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0e7e3c64-da3e-4791-adb0-3257372cae07" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MagicznePiatki.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Source.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2gYKKQvjnSTi2DPMUGBolh0SuRM" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Source.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Dell/OneDrive/Pulpit/Metody Programowania/BaCa MP/BaCa8/MagicznePiatki/MagicznePiatki/src/Main.java&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0e7e3c64-da3e-4791-adb0-3257372cae07" name="Changes" comment="" />
+      <created>1715869009387</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1715869009387</updated>
+      <workItem from="1715869010476" duration="855000" />
+      <workItem from="1715873611166" duration="633000" />
+      <workItem from="1716033325708" duration="1209000" />
+      <workItem from="1716375782961" duration="783000" />
+      <workItem from="1716390256869" duration="2938000" />
+      <workItem from="1716412437722" duration="3792000" />
+      <workItem from="1716419620304" duration="4707000" />
+      <workItem from="1716466608076" duration="3107000" />
+      <workItem from="1716495746743" duration="2593000" />
+      <workItem from="1716550555655" duration="15000" />
+      <workItem from="1716554656949" duration="610000" />
+      <workItem from="1716628947328" duration="4727000" />
+      <workItem from="1716637835123" duration="31000" />
+      <workItem from="1716645463610" duration="1568000" />
+      <workItem from="1716714736033" duration="7525000" />
+      <workItem from="1716828917554" duration="2167000" />
+      <workItem from="1716833932907" duration="10227000" />
+      <workItem from="1716845813803" duration="31000" />
+      <workItem from="1716899985780" duration="16000" />
+      <workItem from="1716925349136" duration="604000" />
+      <workItem from="1717593170095" duration="38000" />
+      <workItem from="1717593232070" duration="164000" />
+      <workItem from="1717753829504" duration="406000" />
+      <workItem from="1717755199552" duration="295000" />
+      <workItem from="1725473245702" duration="4476000" />
+      <workItem from="1726069621355" duration="547000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
